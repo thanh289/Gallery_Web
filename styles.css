@@ -1,0 +1,133 @@
+:root {
+    --bg-color: #fdfbf7;
+    --text-color: #2c241b;
+    --accent-red: #8a1c1c;
+    --accent-gold: #c5a059;
+    --card-bg: #ffffff;
+}
+
+body {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    font-family: 'Lora', serif;
+    background-image: radial-gradient(#e0dcd3 1px, transparent 1px);
+    background-size: 20px 20px;
+}
+
+.title {
+    font-family: 'Playfair Display', serif;
+    color: var(--accent-red) !important;
+    letter-spacing: 0.5px;
+}
+
+.subtitle {
+    font-family: 'Playfair Display', serif;
+    color: var(--text-color) !important;
+    font-style: italic;
+}
+
+.header-decoration {
+    border-bottom: 3px double var(--accent-gold);
+    padding-bottom: 2rem;
+    margin-bottom: 3rem;
+}
+
+.content {
+    line-height: 1.8;
+    text-align: justify;
+}
+
+.section-header {
+    position: relative;
+    display: inline-block;
+    margin-bottom: 2rem;
+    padding-bottom: 10px;
+}
+
+.section-header::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 60px;
+    height: 2px;
+    background-color: var(--accent-gold);
+}
+
+.buttons .button {
+    border: 1px solid var(--accent-gold);
+    background-color: transparent;
+    color: var(--text-color);
+    font-family: 'Playfair Display', serif;
+    border-radius: 2px;
+    transition: all 0.3s ease;
+}
+
+.buttons .button:hover,
+.buttons .button:focus {
+    background-color: var(--accent-red);
+    color: white;
+    border-color: var(--accent-red);
+}
+
+.artifact-card {
+    background: var(--card-bg);
+    padding: 15px;
+    border: 1px solid #e0e0e0;
+    box-shadow: 5px 5px 0px rgba(197, 160, 89, 0.2);
+    transition: transform 0.3s ease;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.artifact-card:hover {
+    transform: translateY(-5px);
+    border-color: var(--accent-gold);
+}
+
+model-viewer {
+    width: 100%;
+    height: 300px;
+    background-color: #fafafa;
+    border-radius: 2px;
+    --poster-color: transparent;
+}
+
+.artifact-name {
+    font-family: 'Playfair Display', serif;
+    font-weight: 700;
+    color: var(--accent-red);
+    margin-top: 1rem;
+    font-size: 1.1rem;
+    text-transform: uppercase;
+}
+
+.artifact-category {
+    font-family: 'Lora', serif;
+    font-style: italic;
+    color: #666;
+    font-size: 0.9rem;
+}
+
+.artifact-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 2rem;
+    margin-bottom: 2rem;
+}
+
+b {
+    color: var(--accent-red);
+    font-weight: 600;
+}
+
+a {
+    color: var(--accent-red);
+}
+
+a:hover {
+    color: var(--accent-gold);
+}

@@ -11,9 +11,9 @@
         rel="stylesheet">
 
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bulma@0.9.4/css/bulma.min.css">
-    <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/3.1.1/model-viewer.min.js"></script>
-    <title>Vietnamese Cultural Heritage 3D Gallery</title>
     <link rel="stylesheet" href="styles.css">
+
+    <title>Vietnamese Cultural Heritage 3D Gallery</title>
 </head>
 
 <body>
@@ -43,10 +43,8 @@
             <div class="content is-size-6">
                 <p>
                     Vietnam's tangible cultural heritage represents a vital record of the creativity and spiritual life
-                    of
-                    past generations. <b>Traditional musical instruments</b>, <b>water puppetry figures</b>,
-                    <b>ceramics</b>, and <b>folk toys</b>
-                    are at risk of irreversible deterioration.
+                    of past generations. <b>Traditional musical instruments</b>, <b>water puppetry figures</b>,
+                    <b>ceramics</b>, and <b>folk toys</b> are at risk of irreversible deterioration.
                 </p>
                 <p>
                     This digital gallery presents a comprehensive collection of high-fidelity 3D models. These
@@ -90,127 +88,19 @@
 
             <div class="has-text-centered mt-6 mb-5">
                 <p class="title is-4 section-header"> Exhibition Hall </p>
-                <div class="buttons is-centered mt-4">
-                    <button class="button" onclick="filterCategory('all')">View All</button>
-                    <button class="button" onclick="filterCategory('instruments')">Musical Instruments</button>
-                    <button class="button" onclick="filterCategory('puppets')">Water Puppetry</button>
-                    <button class="button" onclick="filterCategory('ceramics')">Ceramics</button>
-                    <button class="button" onclick="filterCategory('handicrafts')">Handicrafts</button>
-                    <button class="button" onclick="filterCategory('toys')">Folk Toys</button>
-                    <button class="button" onclick="filterCategory('games')">Folk Games</button>
+
+                <div class="buttons is-centered mt-4" id="filter-buttons">
+                    <button class="button is-active" data-filter="all">View All</button>
+                    <button class="button" data-filter="Musical Instruments">Musical Instruments</button>
+                    <button class="button" data-filter="Folk Toys">Folk Toys</button>
+                    <button class="button" data-filter="Water Puppetry">Water Puppetry</button>
+                    <button class="button" data-filter="Ceramics">Ceramics</button>
+                    <button class="button" data-filter="Folk Games">Folk Games</button>
+                    <button class="button" data-filter="Handicrafts">Handicrafts</button>
                 </div>
             </div>
 
             <div class="artifact-grid" id="gallery-grid">
-
-                <div class="artifact-item" data-category="Folk Toys">
-                    <div class="artifact-card">
-                        <model-viewer src="meshes/bamboo_butterfly.glb" auto-rotate shadow-intensity="1" camera-controls
-                            touch-action="pan-y"></model-viewer>
-                        <p class="artifact-name">Bamboo Butterfly</p>
-                        <p class="artifact-category">Folk Toys</p>
-                    </div>
-                </div>
-
-                <div class="artifact-item" data-category="Musical Instruments">
-                    <div class="artifact-card">
-                        <model-viewer src="meshes/bamboo_flute.glb" auto-rotate shadow-intensity="1" camera-controls
-                            touch-action="pan-y"></model-viewer>
-                        <p class="artifact-name">Bamboo Flute</p>
-                        <p class="artifact-category">Musical Instruments</p>
-                    </div>
-                </div>
-
-                <div class="artifact-item" data-category="Folk Toys">
-                    <div class="artifact-card">
-                        <model-viewer src="meshes/bamboo_odonata.glb" auto-rotate shadow-intensity="1" camera-controls
-                            touch-action="pan-y"></model-viewer>
-                        <p class="artifact-name">Bamboo Odonata</p>
-                        <p class="artifact-category">Folk Toys</p>
-                    </div>
-                </div>
-
-                <div class="artifact-item" data-category="Folk Toys">
-                    <div class="artifact-card">
-                        <model-viewer src="meshes/bamboo_pigeon.glb" auto-rotate shadow-intensity="1" camera-controls
-                            touch-action="pan-y"></model-viewer>
-                        <p class="artifact-name">Bamboo Pigeon</p>
-                        <p class="artifact-category">Folk Toys</p>
-                    </div>
-                </div>
-
-                <div class="artifact-item" data-category="Folk Games">
-                    <div class="artifact-card">
-                        <model-viewer src="meshes/chat_chuyen.glb" auto-rotate shadow-intensity="1" camera-controls
-                            touch-action="pan-y"></model-viewer>
-                        <p class="artifact-name">Chat Chuyen</p>
-                        <p class="artifact-category">Folk Games</p>
-                    </div>
-                </div>
-
-                <div class="artifact-item" data-category="Folk Games">
-                    <div class="artifact-card">
-                        <model-viewer src="meshes/cu_quay.glb" auto-rotate shadow-intensity="1" camera-controls
-                            touch-action="pan-y"></model-viewer>
-                        <p class="artifact-name">Spinning Top</p>
-                        <p class="artifact-category">Folk Games</p>
-                    </div>
-                </div>
-
-                <div class="artifact-item" data-category="Water Puppetry">
-                    <div class="artifact-card">
-                        <model-viewer src="meshes/head_puppet.glb" auto-rotate shadow-intensity="1" camera-controls
-                            touch-action="pan-y"></model-viewer>
-                        <p class="artifact-name">Water Puppet (Chú Tễu)</p>
-                        <p class="artifact-category">Water Puppetry</p>
-                    </div>
-                </div>
-
-                <div class="artifact-item" data-category="Ceramics">
-                    <div class="artifact-card">
-                        <model-viewer src="meshes/oil_lamp.glb" auto-rotate shadow-intensity="1" camera-controls
-                            touch-action="pan-y"></model-viewer>
-                        <p class="artifact-name">Oil Lamp</p>
-                        <p class="artifact-category">Ceramics</p>
-                    </div>
-                </div>
-
-                <div class="artifact-item" data-category="Musical Instruments">
-                    <div class="artifact-card">
-                        <model-viewer src="meshes/rattle_drum.glb" auto-rotate shadow-intensity="1" camera-controls
-                            touch-action="pan-y"></model-viewer>
-                        <p class="artifact-name">Rattle Drum</p>
-                        <p class="artifact-category">Musical Instruments</p>
-                    </div>
-                </div>
-
-                <div class="artifact-item" data-category="Ceramics">
-                    <div class="artifact-card">
-                        <model-viewer src="meshes/three_small_cup.glb" auto-rotate shadow-intensity="1" camera-controls
-                            touch-action="pan-y"></model-viewer>
-                        <p class="artifact-name">Worship Cup Set</p>
-                        <p class="artifact-category">Ceramics</p>
-                    </div>
-                </div>
-
-                <div class="artifact-item" data-category="Handicrafts">
-                    <div class="artifact-card">
-                        <model-viewer src="meshes/toothpick_holder.glb" auto-rotate shadow-intensity="1" camera-controls
-                            touch-action="pan-y"></model-viewer>
-                        <p class="artifact-name">Toothpick Holder</p>
-                        <p class="artifact-category">Handicrafts</p>
-                    </div>
-                </div>
-
-                <div class="artifact-item" data-category="Ceramics">
-                    <div class="artifact-card">
-                        <model-viewer src="meshes/water_cup.glb" auto-rotate shadow-intensity="1" camera-controls
-                            touch-action="pan-y"></model-viewer>
-                        <p class="artifact-name">Worship Cup</p>
-                        <p class="artifact-category">Ceramics</p>
-                    </div>
-                </div>
-
             </div>
 
             <hr style="background-color: var(--accent-gold); opacity: 0.3; margin-top: 3rem;">
@@ -226,44 +116,13 @@
 
         <footer class="footer" style="background-color: #f0ebe0; padding: 3rem 1.5rem;">
             <div class="content has-text-centered">
-                <p class="is-size-7">
-                    <strong>Vietnamese Cultural Heritage 3D Gallery</strong> by UET-VNU Team.
-
-                </p>
+                <p class="is-size-7"><strong>Vietnamese Cultural Heritage 3D Gallery</strong> by UET-VNU Team.</p>
             </div>
         </footer>
 
     </section>
 
-    <script>
-        function filterCategory(category) {
-            const items = document.querySelectorAll('.artifact-item');
-
-            items.forEach(item => {
-                const categoryText = item.getAttribute('data-category');
-
-                let shouldShow = false;
-
-                if (category === 'all') {
-                    shouldShow = true;
-                } else if (category === 'instruments' && categoryText.includes('Musical')) {
-                    shouldShow = true;
-                } else if (category === 'puppets' && categoryText.includes('Puppetry')) {
-                    shouldShow = true;
-                } else if (category === 'ceramics' && categoryText.includes('Ceramics')) {
-                    shouldShow = true;
-                } else if (category === 'handicrafts' && categoryText.includes('Handicrafts')) {
-                    shouldShow = true;
-                } else if (category === 'toys' && categoryText.includes('Folk Toys')) {
-                    shouldShow = true;
-                } else if (category === 'games' && categoryText.includes('Folk Games')) {
-                    shouldShow = true;
-                }
-
-                item.style.display = shouldShow ? 'block' : 'none';
-            });
-        }
-    </script>
+    <script type="module" src="js/main.js"></script>
 
 </body>
 

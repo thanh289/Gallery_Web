@@ -6,14 +6,19 @@
     --card-bg: #ffffff;
 }
 
+
 body {
     background-color: var(--bg-color);
     color: var(--text-color);
     font-family: 'Lora', serif;
     background-image: radial-gradient(#e0dcd3 1px, transparent 1px);
     background-size: 20px 20px;
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
 }
 
+/* Typography */
 .title {
     font-family: 'Playfair Display', serif;
     color: var(--accent-red) !important;
@@ -24,14 +29,18 @@ body {
     font-family: 'Playfair Display', serif;
     color: var(--text-color) !important;
     font-style: italic;
+    margin-top: 5px !important;
+    display: block;
 }
 
+/* Header Decoration */
 .header-decoration {
     border-bottom: 3px double var(--accent-gold);
     padding-bottom: 2rem;
     margin-bottom: 3rem;
 }
 
+/* Content & Layout */
 .content {
     line-height: 1.8;
     text-align: justify;
@@ -55,6 +64,7 @@ body {
     background-color: var(--accent-gold);
 }
 
+/* Buttons */
 .buttons .button {
     border: 1px solid var(--accent-gold);
     background-color: transparent;
@@ -65,12 +75,14 @@ body {
 }
 
 .buttons .button:hover,
-.buttons .button:focus {
+.buttons .button:focus,
+.buttons .button.is-active {
     background-color: var(--accent-red);
     color: white;
     border-color: var(--accent-red);
 }
 
+/* Artifact Card */
 .artifact-card {
     background: var(--card-bg);
     padding: 15px;
@@ -81,19 +93,12 @@ body {
     display: flex;
     flex-direction: column;
     align-items: center;
+    position: relative;
 }
 
 .artifact-card:hover {
     transform: translateY(-5px);
     border-color: var(--accent-gold);
-}
-
-model-viewer {
-    width: 100%;
-    height: 300px;
-    background-color: #fafafa;
-    border-radius: 2px;
-    --poster-color: transparent;
 }
 
 .artifact-name {
@@ -103,6 +108,7 @@ model-viewer {
     margin-top: 1rem;
     font-size: 1.1rem;
     text-transform: uppercase;
+    text-align: center;
 }
 
 .artifact-category {
@@ -112,22 +118,35 @@ model-viewer {
     font-size: 0.9rem;
 }
 
+/* Grid System */
 .artifact-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
     gap: 2rem;
     margin-bottom: 2rem;
 }
 
-b {
-    color: var(--accent-red);
-    font-weight: 600;
+/* Loading Indicator */
+.loading-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: #999;
+    font-size: 0.8rem;
+    font-style: italic;
+    pointer-events: none;
 }
 
-a {
-    color: var(--accent-red);
-}
+/* Links */
+a { color: var(--accent-red); text-decoration: none; }
+a:hover { color: var(--accent-gold); }
 
-a:hover {
-    color: var(--accent-gold);
+/* Model Viewer Default */
+model-viewer {
+    width: 100%;
+    height: 100%;
+    background-color: #fafafa;
+    border-radius: 2px;
+    --poster-color: transparent;
 }

@@ -109,6 +109,7 @@ body {
     font-size: 1.1rem;
     text-transform: uppercase;
     text-align: center;
+    white-space: pre-line;
 }
 
 .artifact-category {
@@ -141,6 +142,11 @@ body {
 /* Links */
 a { color: var(--accent-red); text-decoration: none; }
 a:hover { color: var(--accent-gold); }
+
+/* Detail page title */
+#detail-name {
+    white-space: pre-line;
+}
 
 /* Model Viewer Default */
 model-viewer {

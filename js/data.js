@@ -11,7 +11,7 @@ export const artifacts = [
     },
     {
         id: "bamboo_flute",
-        name: "Bamboo Flute (Sáo Trúc)",
+        name: "Bamboo Flute\n(Sáo Trúc)",
         category: "Musical Instruments",
         video: "videos/bamboo_flute.mp4",
         ply: "splats/bamboo_flute.ply",
@@ -21,13 +21,13 @@ export const artifacts = [
     },
     {
         id: "bamboo_odonata",
-        name: "Bamboo Odonata (Chuồn Chuồn Tre)",
+        name: "Bamboo Odonata\n(Chuồn Chuồn Tre)",
         category: "Folk Toys",
         video: "videos/bamboo_odonata.mp4",
         ply: "splats/bamboo_odonata.ply",
         glb: "meshes/bamboo_odonata.glb",
-        description: "Similar to the bamboo butterfly, the bamboo dragonfly (odonata) is a masterpiece of balance physics. Painted with vibrant colors, it is a popular souvenir from craft villages like Thach Xa (Hanoi).",
-        significance: "Captures the vibrant polychrome aesthetic and the precise center-of-mass engineering characteristic of Thach Xa artisans, safeguarding this iconic souvenir as a permanent digital cultural asset."
+        description: "Similar to the bamboo butterfly, the bamboo dragonfly (odonata) is a masterpiece of balance physics. Painted with vibrant colors, it is a popular souvenir from craft villages like Thach Xa (Hanoi), showcasing the vibrant polychrome aesthetic and precise center-of-mass engineering characteristic of local artisans.",
+        significance: "3D digitization ensures this fragile craft tradition is permanently preserved as craft villages face declining demand, creating a digital archive that can support revival efforts and educational programs about traditional Vietnamese toy-making."
     },
     {
         id: "bamboo_pigeon",
@@ -36,12 +36,12 @@ export const artifacts = [
         video: "videos/bamboo_pigeon.mp4",
         ply: "splats/bamboo_pigeon.ply",
         glb: "meshes/bamboo_pigeon.glb",
-        description: "A carved bamboo figure representing a pigeon. In Vietnamese culture, birds often symbolize peace and freedom. This toy demonstrates the versatility of bamboo in creating various animal forms.",
-        significance: "Highlights the sculptural versatility of bamboo, documenting the folk artist's ability to breathe life into rigid materials through minimalist yet expressive carving techniques distinctive to Vietnamese rural crafts."
+        description: "A carved bamboo figure representing a pigeon. In Vietnamese culture, birds often symbolize peace and freedom. This toy demonstrates the versatility of bamboo in creating various animal forms, showcasing the sculptural versatility and minimalist carving techniques distinctive to Vietnamese rural crafts.",
+        significance: "Digital preservation safeguards this traditional folk toy from disappearing as modern mass-produced toys dominate the market, ensuring future generations can study and appreciate the delicate craftsmanship of bamboo artisans."
     },
     {
         id: "chat_chuyen",
-        name: "Chat Chuyen (Chắt Chuyền)",
+        name: "Chat Chuyen\n(Chắt Chuyền)",
         category: "Folk Games",
         video: "videos/chat_chuyen.mp4",
         ply: "splats/chat_chuyen.ply",
@@ -51,17 +51,17 @@ export const artifacts = [
     },
     {
         id: "cu_quay",
-        name: "Spinning Top (Cù Quay)",
+        name: "Spinning Top\n(Cù Quay)",
         category: "Folk Games",
         video: "videos/cu_quay.mp4",
         ply: "splats/cu_quay.ply",
         glb: "meshes/cu_quay.glb",
-        description: "A traditional wooden spinning top played by rural children. Players use a string to launch the top, aiming to knock over opponents' tops or keep theirs spinning the longest. It embodies the competitive spirit of childhood games.",
-        significance: "Immortalizes the rugged texture and ergonomic design of the wooden top, a tangible artifact of rural childhood entertainment that carries the marks of play and the spirit of village competition."
+        description: "A traditional wooden spinning top played by rural children. Players use a string to launch the top, aiming to knock over opponents' tops or keep theirs spinning the longest. It embodies the competitive spirit of childhood games, with its rugged texture and ergonomic design carrying the marks of play and village traditions.",
+        significance: "Preserves a tangible record of rural childhood culture that is rapidly fading due to urbanization and digital entertainment, allowing researchers and educators to study traditional play patterns and their role in community building across Vietnamese generations."
     },
     {
         id: "head_puppet",
-        name: "Water Puppet (Chú Tễu)",
+        name: "Water Puppet",
         category: "Water Puppetry",
         video: "videos/head_puppet.mp4",
         ply: "splats/head_puppet.ply",
@@ -81,7 +81,7 @@ export const artifacts = [
     },
     {
         id: "rattle_drum",
-        name: "Rattle Drum (Trống Bỏi)",
+        name: "Rattle Drum\n(Trống Bỏi)",
         category: "Musical Instruments",
         video: "videos/rattle_drum.mp4",
         ply: "splats/rattle_drum.ply",
@@ -106,8 +106,8 @@ export const artifacts = [
         video: "videos/toothpick_holder.mp4",
         ply: "splats/toothpick_holder.ply",
         glb: "meshes/toothpick_holder.glb",
-        description: "A handcrafted container for toothpicks, often made from wood or lacquer with intricate inlays or carvings. It is a common item on the dining table, reflecting the Vietnamese habit of hospitality and attention to detail.",
-        significance: "Digitizes the intricate inlay patterns and craftsmanship of daily household objects, reflecting the subtle elegance and culture of hospitality deeply embedded in Vietnamese family life."
+        description: "A handcrafted container for toothpicks, often made from wood or lacquer with intricate inlays or carvings. It is a common item on the dining table, reflecting the Vietnamese habit of hospitality and attention to detail through its intricate patterns and elegant craftsmanship.",
+        significance: "Creates a permanent digital record of everyday household artistry that is being replaced by industrial products, preserving the material culture of Vietnamese hospitality and the aesthetic values that once permeated even the simplest domestic objects."
     },
     {
         id: "water_cup",

@@ -222,15 +222,23 @@ model-viewer {
 .download-section-title {
     font-weight: bold;
     color: var(--accent-red);
+    font-style: normal;
 }
 
-.download-button {
-    border-color: var(--accent-gold);
-    color: var(--text-color);
-}
-
-.download-button:hover {
-    background-color: var(--accent-red);
+/* Thêm .buttons vào trước để ghi đè thuộc tính background: transparent */
+.buttons .download-button {
+    background-color: var(--accent-red) !important; /* Thêm !important để chắc chắn ăn màu */
     border-color: var(--accent-red);
     color: white;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 10px rgba(138, 28, 28, 0.3);
+    opacity: 1; /* Đảm bảo không bị mờ */
+}
+
+.buttons .download-button:hover {
+    background-color: #601313 !important;
+    border-color: #601313;
+    color: white;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(96, 19, 19, 0.5);
 }

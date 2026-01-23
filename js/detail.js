@@ -1,4 +1,3 @@
-import * as THREE from 'three';
 import { Viewer } from '@mkkellogg/gaussian-splats-3d';
 import { artifacts } from './data.js';
 
@@ -12,6 +11,10 @@ if (item) {
     document.getElementById('detail-category').innerText = item.category;
     document.getElementById('detail-desc').innerText = item.description;
     document.getElementById('detail-significance').innerText = item.significance;
+
+    // Set download links
+    document.getElementById('link-download-ply').href = item.ply;
+    document.getElementById('link-download-glb').href = item.glb;
 
     // .glb
     const meshViewer = document.getElementById('mesh-view-container');

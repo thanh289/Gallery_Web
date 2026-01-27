@@ -8,7 +8,7 @@ function createCardHTML(item) {
     div.setAttribute('data-category', item.category);
 
     div.innerHTML = `
-        <div class="artifact-card">
+        <div class="artifact-card" style="cursor: pointer;">
             <div style="width: 100%; height: 280px; position: relative; overflow: hidden; border-radius: 2px; background: #fafafa;">
                 
                 <video 
@@ -31,6 +31,15 @@ function createCardHTML(item) {
             </a>
         </div>
     `;
+
+    const card = div.querySelector('.artifact-card');
+    card.addEventListener('click', (e) => {
+        if (e.target.tagName === 'A' || e.target.closest('a')) {
+            return;
+        }
+        window.location.href = `detail.html?id=${item.id}`;
+    });
+
     return div;
 }
 
